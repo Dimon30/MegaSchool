@@ -1,0 +1,69 @@
+{
+  "participant_name": "Саша",
+  "position": "Мл-инженер",
+  "grade": "Мидл",
+  "experience": "3 года",
+  "turns": [
+    {
+      "turn_id": 1,
+      "agent_visible_message": "Привет! Начнём интервью. Расскажи коротко про свой опыт и какие технологии ты использовал в последних проектах.",
+      "user_message": "Привет",
+      "internal_thoughts": "[Observer]: Кандидат не дал четкого ответа на вопрос о своем опыте и используемых технологиях | flags=['off_topic'] | topic=Опыт и использованные технологии | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 2,
+      "agent_visible_message": "Попросить кандидата дать более подробный ответ",
+      "user_message": "Я обучал модели для определения дефолта клиентов в кредитном скоринге. Для обучения использовал случайные леса так как они самые интерпретируют.",
+      "internal_thoughts": "[Observer]: Кандидат рассказывает о своем опыте работы с машинным обучением в кредитном скоринге, но ответ слишком краток и не дает подробностей. | flags=['uncertain'] | topic=Опыт работы с машинным обучением | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 3,
+      "agent_visible_message": "Попросить кандидата дать более подробный ответ о проектах и технологиях, которые он использовал.",
+      "user_message": "Я исыпользовал catboost и классичекие методы машинного обучения",
+      "internal_thoughts": "[Observer]: Кандидат упомянул CatBoost и классические методы машинного обучения, но ответ слишком краток и не дает подробностей о проектах. | flags=['off_topic'] | topic=Опыт и технологии | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 4,
+      "agent_visible_message": "Попросить кандидата дать более подробный ответ о проектах и технологиях, которые он использовал.",
+      "user_message": "Был проект по опредлению можно ли человеку выдавать кредит, динамическому ценообразованию для увеличению конверсии товаров",
+      "internal_thoughts": "[Observer]: Кандидат описывает два проекта: определение возможности выдачи кредита и динамическое ценообразование. Использует случайные леса, CatBoost и классические методы машинного обучения. | flags=['off_topic'] | topic=Опыт работы и используемые технологии | difficulty_action=lower\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 5,
+      "agent_visible_message": "Попросить кандидата конкретизировать технологии и проекты, которые он использовал.",
+      "user_message": "не знаю",
+      "internal_thoughts": "[Observer]: Кандидат не уверен — стоит упростить и дать наводку. | flags=['uncertain'] | topic=sql_basics | difficulty_action=lower\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 6,
+      "agent_visible_message": "Ок, упростим: что такое первичный ключ в SQL и зачем он нужен? Можешь привести пример.",
+      "user_message": "он нужен для уникальной идентификации объекта в бд, а также с помощью уникальных ключей можно объединять таблицы",
+      "internal_thoughts": "[Observer]: Кандидат дает правильный ответ на простую задачу по первичным ключам в SQL, но не демонстрирует глубокого понимания концепции. | flags=['good_answer'] | topic=SQL и базовые концепции | difficulty_action=keep\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 7,
+      "agent_visible_message": "Продолжайте с вопросом о secondary keys или join-операциях",
+      "user_message": "Допустим нужно вывести данные из двух таблиц то для этого нужно сначала объединить на основе первичного ключа чтобы не было повторов а затем вывести необхаодимые строки",
+      "internal_thoughts": "[Observer]: Кандидат описывает основную концепцию первичного ключа в SQL, но упускает из виду вторичные ключи и join-операции. | flags=['off_topic'] | topic=SQL, первичный ключ | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 8,
+      "agent_visible_message": "Продолжайте с вопросом о secondary keys или join-операциях",
+      "user_message": "больше нечего сказать",
+      "internal_thoughts": "[Observer]: Кандидат не смог продолжить ответ на вопрос об объединении таблиц и вторичных ключах | flags=['off_topic', 'confident_wrong'] | topic=SQL | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 9,
+      "agent_visible_message": "Продолжайте с другим вопросом, чтобы оценить знания кандидата в области SQL",
+      "user_message": "а много еще вопросов будет?",
+      "internal_thoughts": "[Observer]: Кандидат не смог продолжить ответ на вопрос о secondary keys или join-операциях и вместо этого спросил, сколько еще вопросов будет. | flags=['off_topic'] | topic=SQL | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    },
+    {
+      "turn_id": 10,
+      "agent_visible_message": "Попросите кандидата повторно задать вопрос об SQL и мягко вернуться к теме.",
+      "user_message": "а при чем тут скл у нас же собес по мл?",
+      "internal_thoughts": "[Observer]: Кандидат не может продолжить ответ на вопрос о secondary keys или join-операциях и вместо этого задает встречный вопрос об SQL. | flags=['off_topic'] | topic=secondary keys или join-операции | difficulty_action=raise\n[Interviewer]: Вопрос выбран по рекомендации Observer."
+    }
+  ],
+  "final_feedback": null
+}
